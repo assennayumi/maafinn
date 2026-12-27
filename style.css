@@ -1,0 +1,223 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND WEBSITE */
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffafcc,
+        #ffc8dd
+    );
+
+    font-family: 'Comic Sans MS', cursive;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+/* KOTAK UTAMA */
+.container {
+    background: rgba(255, 255, 255, 0.85);
+
+    padding: 35px 25px;
+    border-radius: 25px;
+
+    text-align: center;
+
+    max-width: 450px;
+    width: 100%;
+
+    box-shadow: 0 10px 35px rgba(255, 80, 140, 0.25);
+
+    position: relative;
+    z-index: 2;
+
+    animation: muncul 0.8s ease;
+}
+
+/* JUDUL */
+h1 {
+    color: #ff4d88;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAF */
+p {
+    color: #9d4267;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* EMOJI */
+.emoji {
+    font-size: 65px;
+    margin-bottom: 15px;
+
+    animation: goyang 2s infinite;
+}
+
+/* TEMPAT TOMBOL */
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+    min-height: 65px;
+}
+
+/* SEMUA TOMBOL */
+button {
+    border: none;
+
+    padding: 13px 20px;
+    border-radius: 30px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: transform 0.2s, background 0.2s;
+
+    font-family: inherit;
+}
+
+/* TOMBOL IYA */
+#yesBtn {
+    background: #ff4d88;
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(255, 77, 136, 0.35);
+}
+
+#yesBtn:hover {
+    background: #ff2673;
+    transform: scale(1.08);
+}
+
+/* TOMBOL GA */
+#noBtn {
+    background: #eeeeee;
+    color: #777777;
+}
+
+#noBtn:hover {
+    background: #dddddd;
+}
+
+/* PESAN RAYUAN */
+#message {
+    margin-top: 20px;
+
+    color: #ff4d88;
+    font-size: 0.95rem;
+
+    min-height: 25px;
+}
+
+/* ANIMASI HATI */
+.heart {
+    position: fixed;
+    bottom: -50px;
+
+    pointer-events: none;
+
+    animation: terbang linear forwards;
+
+    z-index: 1;
+}
+
+/* MENYEMBUNYIKAN HALAMAN */
+.hidden {
+    display: none;
+}
+
+/* TULISAN PENUTUP */
+.final-text {
+    color: #ff2673;
+
+    font-size: 1.5rem;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+}
+
+/* EMOJI HALAMAN AKHIR */
+.love {
+    font-size: 75px;
+
+    animation: goyang 1.5s infinite;
+}
+
+.kiss {
+    margin-top: 25px;
+}
+
+/* ANIMASI KOTAK MUNCUL */
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ANIMASI GOYANG */
+@keyframes goyang {
+    0%, 100% {
+        transform: rotate(-8deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+}
+
+/* ANIMASI HATI TERBANG */
+@keyframes terbang {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    button {
+        font-size: 0.85rem;
+        padding: 12px 15px;
+    }
+
+}
